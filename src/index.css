@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+    --breakpoint-3xl: 96.063rem;
+    /* 1536px */
+    --breakpoint-2xl: 75.938rem;
+    /* 1215px */
+    --breakpoint-xl: 64.063rem;
+    /* 1025px */
+    --breakpoint-lg: 52.188rem;
+    /* 835px */
+    --breakpoint-sd: 40rem;
+    /* 640px */
+    --breakpoint-md: 27rem;
+    /* 432px */
+}
+
+*{
+    box-sizing: border-box;
+}
+.nav-item {
+    position: relative;
+    letter-spacing: 1px;
+    color: #0055a8;
+}
+
+.nav-item::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 0.5px;
+    background: #0055a8;
+    transition: width 300ms ease;
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+
+.navBurger-item {
+    position: relative;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.navBurger-item::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 0.5px;
+    background: white;
+    transition: width 300ms ease;
+}
+
+.navBurger-item:hover::after {
+    width: 100%;
+}

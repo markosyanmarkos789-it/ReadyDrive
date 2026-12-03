@@ -2,6 +2,7 @@ import { useState } from "react"
 import { container } from "../../db/Style"
 import NavBarForHeader from "./NavBar"
 import BurgerMenu from "./BurgerMenu"
+import logo from "../../assets/logo.png"
 const Header_layouts = () => {
   const [isOpen, setIsOpen] = useState(false)
   return (
@@ -9,7 +10,7 @@ const Header_layouts = () => {
       <header>
         <div className="flex justify-between items-center">
           <div>
-            <img width={70} src="../../public/logo.png" alt="" />
+            <img width={70} src={logo} alt="" />
           </div>
           <div>
             <NavBarForHeader />

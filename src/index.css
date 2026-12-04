@@ -22,6 +22,9 @@
     position: relative;
     letter-spacing: 1px;
     color: #0055a8;
+    /* color: #002953; */
+
+    
 }
 
 .nav-item::after {
@@ -58,4 +61,8 @@
 
 .navBurger-item:hover::after {
     width: 100%;
+}
+
+.anim {
+    animation-duration: 1s;
 }

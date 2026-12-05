@@ -1,2 +1,2 @@
-export const container = "max-w-[1260px] mx-auto px-[10px]  max-[600px]:px-[25px] max-[1260px]:px-[50px]"
+export const container = "max-w-[1260px] mx-auto px-[10px]  max-[600px]:px-[22px] max-[1260px]:px-[50px]"
 export const paddingItems = `pt-[12px] px-[20px] 3xl:px-[200px] xl:px-[100px] lg:px-[60px] md:px-[40px]`

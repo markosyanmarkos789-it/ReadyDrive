@@ -1,4 +1,4 @@
-import hero from "../../assets/HeroImage.png"
+import hero from "../../assets/HeroImage.webp"
 import { container } from "../../db/Style"
 import HeroContext from "./HeroContext"
 

@@ -15,12 +15,12 @@ const OurCapablities_Layouts = () => {
 
                     <div className="w-[20%] h-[2px] bg-blue-500"></div>
                 </div>
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 flex justify-items-center">
-                    <div className="flex m-[10px] flex-col w-fit text-center rounded-[20px] bg-gray-100 py-[20px]">
+                <div className="grid grid-cols-1 sd:grid-cols-2 xl:grid-cols-3 gap-6  justify-items-center">
+                    <div className="flex m-[10px] max-w-[470px] flex-col w-fit text-center rounded-[20px] bg-gray-100 py-[20px]">
                         <div>
                             <img className="rounded-[20px]" src={test} alt="" />
                         </div>
-                        <div className="px-[20px]">
+                        <div className="px-[20px] flex flex-col h-full justify-between w-[100%] ">
                             <div className="pb-[10px]">
                                 <div className="text-[25px]">Թեստեր</div>
                                 <div className="text-[20px] text-gray-500">Ստուգիր քո գիտելիքները Թեստերի միջոցով</div>
@@ -37,14 +37,14 @@ const OurCapablities_Layouts = () => {
                             </div>
                         </div>
                     </div>
-                    <div className="flex m-[10px] flex-col w-fit text-center rounded-[20px] bg-gray-100 py-[20px]">
+                    <div className="flex m-[10px] max-w-[470px] flex-col w-fit text-center rounded-[20px] bg-gray-100 py-[20px]">
                         <div>
                             <img className="rounded-[20px]" src={sings} alt="" />
                         </div>
-                        <div className="px-[20px]">
+                        <div className="px-[20px] flex flex-col h-full justify-between w-[100%]">
                             <div className=" pb-[10px]">
                                 <div className="text-[25px]">Ճանապարհային նշաններ</div>
-                                <div className="text-[20px] text-gray-500">Ստուգիր քո գիտելիքները Թեստերի միջոցով</div>
+                                <div className="text-[20px] text-gray-500">Ծանոթացիր Ճանապարհային նշաններին և դրանց նշանակությանը</div>
                             </div>
                             <div className="flex items-center justify-center gap-5">
                                 <div className="w-[50%] h-[2px] bg-blue-500"></div>
@@ -58,14 +58,14 @@ const OurCapablities_Layouts = () => {
                             </div>
                         </div>
                     </div>
-                    <div className="flex m-[10px] flex-col w-fit text-center rounded-[20px] bg-gray-100 py-[20px] ">
+                    <div className="flex m-[10px] max-w-[470px] flex-col w-fit text-center rounded-[20px] bg-gray-100 py-[20px] ">
                         <div>
                             <img className="rounded-[20px]" src={rules} alt="" />
                         </div>
-                        <div className="px-[20px]">
+                        <div className="px-[20px]  flex flex-col h-full justify-between w-[100%]">
                             <div className="pb-[10px]">
-                                <div className="text-[25px]">Ճանապարհային նշաններ</div>
-                                <div className="text-[20px] text-gray-500">Ստուգիր քո գիտելիքները Թեստերի միջոցով</div>
+                                <div className="text-[25px]">Ճանապարհային Կանոններ</div>
+                                <div className="text-[20px] text-gray-500">Սովորիր երթևեկության Կանոնները հեշտ և պարզ ձևով</div>
                             </div>
                             <div className="flex items-center justify-center gap-5">
                                 <div className="w-[50%] h-[2px] bg-blue-500"></div>

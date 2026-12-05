@@ -1,9 +1,8 @@
 import { useState } from "react"
-import { container, paddingItems } from "../../db/Style"
+import { container } from "../../db/Style"
 import NavBarForHeader from "./NavBar"
 import BurgerMenu from "./BurgerMenu"
 import logo from "../../assets/logo.png"
-import { Link } from "react-router-dom"
 const Header_layouts = () => {
   const [isOpen, setIsOpen] = useState(false)
   return (
@@ -24,9 +23,9 @@ const Header_layouts = () => {
            </div>
          </div>
        </header>
-       <div>
+       {isOpen ? <div>
          <BurgerMenu isOpen={isOpen} setIsOpen={setIsOpen} />
-       </div>
+       </div> : <></>}
      </div>
   )
 }

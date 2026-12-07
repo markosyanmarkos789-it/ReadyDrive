@@ -1,4 +1,11 @@
+import { useNavigate } from "react-router-dom"
+
 const HeroContext = () => {
+  const navigate = useNavigate()
+  const navigateTestPage = () => {
+    navigate(`/tests`)
+  }
+
   return (
     <div className="flex h-full">
       <div className="flex overflow-y-auto font-[sans-sherif] mt-[10vh] mb-[15px]">
@@ -24,7 +31,7 @@ const HeroContext = () => {
           </div>
           <div className="flex gap-[10px] flex-wrap">
             <div>
-              <button className="flex items-center text-white gap-[10px] p-[8px_25px] bg-blue-500 rounded-[20px] xl:text-[22px]">
+              <button onClick={navigateTestPage} className="flex items-center text-white gap-[10px] p-[8px_25px] bg-blue-500 rounded-[20px] xl:text-[22px] cursor-pointer">
                 <i className="fa-solid fa-play "></i>
                 <span className="font-[arial] ">Սկսել թեստը</span>
                 <i className="fa-solid fa-arrow-right-long"></i>

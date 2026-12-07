@@ -1,7 +1,7 @@
-import { container } from "../../db/Style"
-import test from "../../assets/OportunitesImage/Tests.png"
-import sings from "../../assets/OportunitesImage/signs.png"
-import rules from "../../assets/OportunitesImage/rules.png"
+import { container } from "../../../db/Style"
+import test from "../../../assets/OportunitesImage/Tests.png"
+import sings from "../../../assets/OportunitesImage/signs.png"
+import rules from "../../../assets/OportunitesImage/rules.png"
 const OurCapablities_Layouts = () => {
     return (
         <div className={`${container}`}>
@@ -15,7 +15,7 @@ const OurCapablities_Layouts = () => {
 
                     <div className="w-[20%] h-[2px] bg-blue-500"></div>
                 </div>
-                <div className="grid grid-cols-1 sd:grid-cols-2 xl:grid-cols-3 gap-6  justify-items-center">
+                <div className="grid grid-cols-1 xl:grid-cols-3 gap-6  justify-items-center">
                     <div className="flex m-[10px] max-w-[470px] flex-col w-fit text-center rounded-[20px] bg-gray-100 py-[20px]">
                         <div>
                             <img className="rounded-[20px]" src={test} alt="" />
@@ -23,7 +23,7 @@ const OurCapablities_Layouts = () => {
                         <div className="px-[20px] flex flex-col h-full justify-between w-[100%] ">
                             <div className="pb-[10px]">
                                 <div className="text-[25px]">Թեստեր</div>
-                                <div className="text-[20px] text-gray-500">Ստուգիր քո գիտելիքները Թեստերի միջոցով</div>
+                                <div className="text-[20px] text-gray-500">Ստուգիր գիտելիքներդ և պատրաստվիր քննությանը Թեստերի միջոցով</div>
                             </div>
                             <div className="flex items-center justify-center gap-5">
                                 <div className="w-[50%] h-[2px] bg-blue-500"></div>

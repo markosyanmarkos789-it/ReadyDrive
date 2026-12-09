@@ -25,7 +25,7 @@ const CategoriesInSignsPage = () => {
                             key={el.id}
                             className="flex flex-col rounded-xl border border-blue-100 bg-[#f5f8fe] p-4"
                         >
-                            <div className="flex min-h-[56px] items-start gap-2.5">
+                            <div className="flex sd:min-h-[56px] items-start gap-2.5">
                                 <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600 text-sm font-bold text-white">
                                     {el.id}
                                 </span>

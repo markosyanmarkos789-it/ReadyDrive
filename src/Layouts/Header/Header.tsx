@@ -2,7 +2,7 @@ import { useState } from "react"
 import { container } from "../../db/Style"
 import NavBarForHeader from "./NavBar"
 import BurgerMenu from "./BurgerMenu"
-import logo from "../../assets/logo.png"
+import logo from "../../assets/Logo/logo.png"
 const Header_layouts = () => {
   const [isOpen, setIsOpen] = useState(false)
   return (

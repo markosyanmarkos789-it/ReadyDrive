@@ -1,5 +1,5 @@
 import { container } from "../../db/Style"
-import logo from "../../assets/logo(white).png"
+import logo from "../../assets/Logo/logo(white).png"
 import { NavLink } from "react-router-dom"
 const Footer_Layouts = () => {
   return (

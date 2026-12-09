@@ -2,7 +2,20 @@ import { container } from "../../../db/Style"
 import test from "../../../assets/OportunitesImage/Tests.png"
 import sings from "../../../assets/OportunitesImage/signs.png"
 import rules from "../../../assets/OportunitesImage/rules.png"
+import { useNavigate } from "react-router-dom"
 const OurCapablities_Layouts = () => {
+    const navigate = useNavigate();
+    const navigateTestsPage = () => {
+        navigate("/tests")
+    }
+
+    const navigateSignsPage = () => {
+        navigate("/signs")
+    }
+
+    const naviateRulesPage = () => {
+        navigate("/rules")
+    }
     return (
         <div className="bg-white relative z-88">
             <div className={`${container}`}>
@@ -28,7 +41,7 @@ const OurCapablities_Layouts = () => {
                                 </div>
                                 <div className="flex items-center justify-center gap-5">
                                     <div className="w-[50%] h-[2px] bg-blue-500"></div>
-                                    <button>
+                                    <button onClick={navigateTestsPage}>
                                         <div className=" cursor-pointer rounded-[50px] bg-blue-500 flex justify-center w-[40px] h-[40px] items-center">
                                             <i className="fa-solid fa-arrow-right-long text-white "></i>
                                         </div>
@@ -49,7 +62,7 @@ const OurCapablities_Layouts = () => {
                                 </div>
                                 <div className="flex items-center justify-center gap-5">
                                     <div className="w-[50%] h-[2px] bg-blue-500"></div>
-                                    <button>
+                                    <button onClick={navigateSignsPage}>
                                         <div className=" cursor-pointer rounded-[50px] bg-blue-500 flex justify-center w-[40px] h-[40px] items-center">
                                             <i className="fa-solid fa-arrow-right-long text-white "></i>
                                         </div>
@@ -70,7 +83,7 @@ const OurCapablities_Layouts = () => {
                                 </div>
                                 <div className="flex items-center justify-center gap-5">
                                     <div className="w-[50%] h-[2px] bg-blue-500"></div>
-                                    <button>
+                                    <button onClick={naviateRulesPage}>
                                         <div className=" cursor-pointer rounded-[50px] bg-blue-500 flex justify-center w-[40px] h-[40px] items-center">
                                             <i className="fa-solid fa-arrow-right-long text-white "></i>
                                         </div>

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Նախազգուշացնող նշաններ",
+    "description": "Զգուշացնում են ճանապարհի հնարավոր վտանգների մասին։",
+    "img": "/Images/SignsCategories/warning-signs.png"
+  },
+  {
+    "id": 2,
+    "title": "Առավելության նշաններ",
+    "description": "Սահմանում են երթևեկության անցման հերթականությունը։",
+    "img": "/Images/SignsCategories/priority-signs.png"
+  },
+  {
+    "id": 3,
+    "title": "Արգելող նշաններ",
+    "description": "Արգելում են որոշակի գործողություններ։",
+    "img": "/Images/SignsCategories/prohibitory-signs.png"
+  },
+  {
+    "id": 4,
+    "title": "Թելադրող նշաններ",
+    "description": "Ցույց են տալիս երթևեկության պարտադիր ուղղությունները։",
+    "img": "/Images/SignsCategories/mandatory-signs.png"
+  },
+  {
+    "id": 5,
+    "title": "Հատուկ թելադրանքի նշաններ",
+    "description": "Սահմանում են երթևեկության հատուկ ռեժիմներ։",
+    "img": "/Images/SignsCategories/special-regulation-signs.png"
+  },
+  {
+    "id": 6,
+    "title": "Տեղեկատվության նշաններ",
+    "description": "Տեղեկություն են տալիս ճանապարհների և ուղղությունների մասին։",
+    "img": "/Images/SignsCategories/information-signs.png"
+  },
+  {
+    "id": 7,
+    "title": "Սպասարկման նշաններ",
+    "description": "Տեղեկացնում են ճանապարհամերձ սպասարկման կետերի մասին։",
+    "img": "/Images/SignsCategories/service-signs.png"
+  },
+  {
+    "id": 8,
+    "title": "Լրացուցիչ տեղեկատվության ցուցանակներ",
+    "description": "Հստակեցնում կամ լրացնում են հիմնական նշանների նշանակությունը։",
+    "img": "/Images/SignsCategories/additional-plates.png"
+  }
+]

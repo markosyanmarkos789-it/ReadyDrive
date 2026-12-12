@@ -15,17 +15,19 @@
     /* 432px */
 }
 
-*{
+* {
     box-sizing: border-box;
 }
+
 .nav-item {
     position: relative;
     letter-spacing: 1px;
     color: #0055a8;
     /* color: #002953; */
 
-    
+
 }
+
 .nav-item::after {
     content: "";
     position: absolute;
@@ -66,3 +68,19 @@
     animation-duration: 1s;
 }
 
+/* Scrollbar width */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+}
+
+/* Scrollbar background */
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+    margin-block: 15px;
+}
+
+/* Scrollbar thumb */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: gray;
+    border-radius: 10px;
+}

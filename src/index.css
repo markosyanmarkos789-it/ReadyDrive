@@ -68,19 +68,34 @@
     animation-duration: 1s;
 }
 
-/* Scrollbar width */
+/* Chrome, Edge, Safari */
 .custom-scrollbar::-webkit-scrollbar {
     width: 5px;
 }
 
-/* Scrollbar background */
 .custom-scrollbar::-webkit-scrollbar-track {
     background: transparent;
     margin-block: 15px;
 }
 
-/* Scrollbar thumb */
 .custom-scrollbar::-webkit-scrollbar-thumb {
     background: gray;
     border-radius: 10px;
 }
+
+/* Scrollbar width
+.custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+}
+
+/* Scrollbar background */
+/* .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+    margin-block: 15px;
+} */
+
+/* Scrollbar thumb */
+/* .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: gray;
+    border-radius: 10px;
+} */ 

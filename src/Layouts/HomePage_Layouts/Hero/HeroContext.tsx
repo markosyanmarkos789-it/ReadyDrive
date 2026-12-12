@@ -5,7 +5,9 @@ const HeroContext = () => {
   const navigateTestPage = () => {
     navigate(`/tests`)
   }
-
+  const navigateRulesPage = () => {
+    navigate("/rules")
+  }
   return (
     <div className="flex h-full">
       <div className="flex overflow-y-auto font-[sans-sherif] mt-[10vh] mb-[15px]">
@@ -38,7 +40,7 @@ const HeroContext = () => {
               </button>
             </div>
             <div>
-              <button className="flex items-center text-[#2f7cf7] bg-white gap-[10px]  p-[8px_25px] border-b border-2 border-blue-500 rounded-[20px] xl:text-[22px]">
+              <button onClick={navigateRulesPage} className="flex items-center text-[#2f7cf7] bg-white gap-[10px]  p-[8px_25px] border-b border-2 border-blue-500 rounded-[20px] xl:text-[22px] cursor-pointer">
                 <i className="fa-solid fa-book-open"></i>
                 <span className="font-[arial]">Ուսումնասիրել կանոնները</span>
               </button>

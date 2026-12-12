@@ -6,7 +6,7 @@ const SignsRouting = () => {
     return (
         <Routes>
             <Route path="/signs" element={<SignsPage />}></Route>
-            <Route path="/signs/:id" element={<Signs_PageForCategoryId />}></Route>
+            <Route path="/signs/:url" element={<Signs_PageForCategoryId />}></Route>
         </Routes>
     )
 }

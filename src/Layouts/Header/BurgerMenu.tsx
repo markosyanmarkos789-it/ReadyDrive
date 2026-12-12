@@ -25,7 +25,7 @@ const BurgerMenu = ({ isOpen, setIsOpen }: BurgerMenuProps) => {
               <NavLink
                 to="/"
                 className={({ isActive }) =>
-                  `group relative text-white/50 text-white/100 after:content-[''] after:absolute after:-bottom-[5px] after:left-0 after:h-[1px] after:bg-white after:transition-all after:duration-300
+                  `group relative text-white/80 after:content-[''] after:absolute after:-bottom-[5px] after:left-0 after:h-[1px] after:bg-white after:transition-all after:duration-300
                   ${isActive ? "text-white/100 after:w-full" : "after:w-0"}`
                 }
               >
@@ -34,7 +34,7 @@ const BurgerMenu = ({ isOpen, setIsOpen }: BurgerMenuProps) => {
             </div>
             <div>
               <NavLink
-                to="/test"
+                to="/tests"
                 className={({ isActive }) =>
                   `group relative text-white/80 hover:after:w-full after:content-[''] after:absolute after:-bottom-[5px] after:left-0 after:h-[1px] after:bg-white after:transition-all after:duration-300
                   ${isActive ? "text-white/100 after:w-full" : "after:w-0"}`

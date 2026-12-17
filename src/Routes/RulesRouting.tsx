@@ -1,11 +1,10 @@
-import { Routes, Route } from "react-router-dom"
+import { Route } from "react-router-dom"
 import RulesPage from "../Pages/Rules/Rules_Page"
 
-const RulesRouting = () => {
-    return (
-        <Routes>
-            <Route path="/rules" element={<RulesPage />}></Route>
-        </Routes>
-    )
-}
+
+
+const RulesRouting = [
+    <Route path="/rules" element={<RulesPage />}></Route>
+
+]
 export default RulesRouting

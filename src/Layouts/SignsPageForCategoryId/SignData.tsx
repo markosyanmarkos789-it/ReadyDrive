@@ -26,11 +26,11 @@ const SignData = ({ title, img, description, onClose }: ChildComp) => {
                     </button>
                 </div>
 
-                <div className="w-[150px]">
-                    <img src={img} alt="" />
+                <div className="w-[150px] flex justify-center ">
+                    <img className="max-h-[150px]" src={img} alt="" />
                 </div>
 
-                <div className="text-center">{title}</div>
+                <div className="text-center font-bold">{title}</div>
 
                 <div>{description}</div>
 

@@ -10,8 +10,8 @@ const HeroContext = () => {
   }
   return (
     <div className="flex h-full">
-      <div className="flex overflow-y-auto font-[sans-sherif] mt-[10vh] mb-[15px]">
-        <div className="flex flex-col h-fit max-h-[67dvh] overflow-y-auto
+      <div className="flex font-[sans-sherif] mt-[10vh] mb-[15px]">
+        <div className="flex flex-col h-fit max-h-[67dvh] overflow-y-auto custom-scrollbar
                 rounded-[20px] bg-white/20 backdrop-blur-sm
                 px-[20px] py-[30px] gap-[15px] tracking-[1px]
                 max-w-[320px] md:max-w-[500px] lg:max-w-[600px]

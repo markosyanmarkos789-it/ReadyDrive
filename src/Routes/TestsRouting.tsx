@@ -1,12 +1,8 @@
-import { Routes,Route } from "react-router-dom"
+import { Route } from "react-router-dom"
 import TestsPage from "../Pages/Tests/Tests_Page"
 
-const TestsRouting = () => {
-    return (
-        <Routes>
-            <Route path="/tests" element={<TestsPage />}></Route>
-        </Routes>
-    )
-}
 
+const TestsRouting = [
+    <Route path="/tests" element={<TestsPage />}></Route>
+]
 export default TestsRouting

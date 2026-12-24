@@ -5,16 +5,19 @@ import SignsInCategories from "../../Layouts/SignsPageForCategoryId/SignsInCateg
 const SignsPageForCategoryId_Component = () => {
 
   return (
-    <>
-      {/* */}
-      <Header_layouts />
-      {/* */}
-      <SignsInCategories />
-      {/* */}
-      <Footer_Layouts />
-      {/* */}
+    <div className="min-h-screen flex flex-col">
+      <div className="shrink-0">
+        <Header_layouts />
+      </div>
 
-    </>
+      <main className="flex-1">
+        <SignsInCategories />
+      </main>
+
+      <div className="shrink-0">
+        <Footer_Layouts />
+      </div>
+    </div>
   )
 }
 

@@ -3,16 +3,17 @@ import Header_layouts from "../../Layouts/Header/Header"
 
 const TestsPage_Component = () => {
   return (
-    <>
-      {/* */}
-      <Header_layouts />
-      {/* */}
+    <div className="min-h-screen flex flex-col">
+      <div className="shrink-0">
+        <Header_layouts />
+      </div>
+      <main className="flex-1">
 
-      {/* */}
-      <Footer_Layouts />
-      {/* */}
-
-    </>
+      </main>
+      <div className="shrink-0">
+        <Footer_Layouts />
+      </div>
+    </div>
   )
 }
 

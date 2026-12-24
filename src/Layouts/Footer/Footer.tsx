@@ -3,7 +3,7 @@ import logo from "../../assets/Logo/logo(white).png"
 import { NavLink } from "react-router-dom"
 const Footer_Layouts = () => {
   return (
-    <div className="bg-[#002953]">
+    <div className="bg-[#002953] ">
       <div className={`${container} py-[20px]`}>
         <div className="flex flex-col justify-between items-center gap-[10px]">
           <div className="flex text-center items-center gap-[20px]">
